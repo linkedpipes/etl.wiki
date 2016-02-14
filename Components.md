@@ -3,11 +3,11 @@ LinkedPipes ETL consist of several components:
 * Executor-Monitor 
 * Frontend
 
-## Executor
+## [Executor](https://github.com/linkedpipes/etl/wiki/Component-Executor)
 Can execute a single pipeline.
 
-## Executor-Monitor 
+## [Executor-Monitor](https://github.com/linkedpipes/etl/wiki/Component-Executor-Monitor)
 Is responsible for pipeline executions on a single machine.
 
-## Frontend
+## [Frontend](https://github.com/linkedpipes/etl/wiki/Component-Frontend)
 Provides AngularJs frontend, manage pipeline and component repository.
