@@ -1,4 +1,5 @@
 ## REST API
+This component is not designed to be used directly, instead API of Executor Monitor should be used.
 
 ### Methods
 
