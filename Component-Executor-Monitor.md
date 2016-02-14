@@ -8,7 +8,7 @@
 | /api/v1/executions/{id}/logs     |GET   | - | Log file. | Available only for finished pipelines. | 
 | /api/v1/executions/{id}/debug    |GET   | - | 2) | Return list of debug resources. |
 | /api/v1/executions/{id}/labels   |GET   | - | 3) | List of used labels. |
-| /api/v1/executions/{id}?changedSince |GET   | - | 4) | Single execution detail. |
+| /api/v1/executions/{id}?changedSince= |GET   | - | 4) | Single execution detail. |
 | /api/v1/executions/{id}          |DELETE| - | -  | Delete files of given execution. |
 | /api/v1/executions               |GET   | - | 5) | List of executions. |
 | /api/v1/executions               |POST  | 6) | 7) | Create a new execution from given pipeline file. |
