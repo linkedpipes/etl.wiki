@@ -8,10 +8,10 @@
 | /api/v1/executions/{id}/logs     |GET   | - | Log file. | Available only for finished pipelines. | 
 | /api/v1/executions/{id}/debug    |GET   | - | 2) | Return list of debug resources. |
 | /api/v1/executions/{id}/labels   |GET   | - | 3) | List of used labels. |
-| /api/v1/executions/{id}?changedSince= |GET   | - | 4) | Single execution detail. |
+| /api/v1/executions/{id}          |GET   | - | 4) | Single execution detail. |
 | /api/v1/executions/{id}          |DELETE| - | -  | Delete files of given execution. |
-| /api/v1/executions               |GET   | - | 5) | List of executions. |
-| /api/v1/executions               |POST  | 6) | 7) | Create a new execution from given pipeline file. |
+| /api/v1/executions?changedSince= |GET   | - | 5) | List of executions. |
+| /api/v1/executions               |POST  | 6)| 7) | Create a new execution from given pipeline file. |
 
 ### Data structures
 
@@ -41,7 +41,6 @@
  * count
  * created - Time of list creation.
 * payload - List of 5).payload
-* deleted - List of removed executions URIs, since 'changedSince'.
 
 5)
 * exception
@@ -58,10 +57,11 @@
   * current - Number of currently executed DPUs. 
   * total - Number of DPUs to execute.
   * lastChange - Time of last change in progress.
-* currentComponentLabel - Label of currently running DPU.
-* currentComponentProgress - Same as pipelineProgress but used to report progress in a single DPU.
-* running
-* executionDirectorySize
+ * currentComponentLabel - Label of currently running DPU.
+ * currentComponentProgress - Same as pipelineProgress but used to report progress in a single DPU.
+ * running
+ * executionDirectorySize
+* deleted - List of removed executions URIs, since 'changedSince'.
 
 6) Pipeline definition in form of json-ld.
 
