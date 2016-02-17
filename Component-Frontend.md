@@ -19,9 +19,9 @@
 | /resources/pipelines/{id}     | DELETE | - | - | Delete pipeline. |
 | /resources/pipelines/{id}     | POST | - | 5)| Create a new pipeline. |
 | /resources/pipelines/{id}     | PUT | 4) | - | Set pipeline. |
-| /resources/executions         | GET |  | | See execution-monitor |
-| /resources/executions/{id}    | GET |  | | See execution-monitor |
-| /resources/executions/{id}    | DELETE |  |  | See execution-monitor |
+| /resources/executions         | GET |  | | See execution-monitor /api/v1/executions |
+| /resources/executions/{id}    | GET |  | | See execution-monitor /api/v1/executions/{id} |
+| /resources/executions/{id}    | DELETE |  |  | See execution-monitor /api/v1/executions/{id} |
 | /resources/executions/{id}/messages| GET  |  |  | See execution-monitor /api/v1/executions/{id}/messages |
 | /resources/executions/{id}/logs    | GET  |  |  | See execution-monitor /api/v1/executions/{id}/logs |
 | /resources/executions/{id}/labels  | GET  |  |  | See execution-monitor /api/v1/executions/{id}/labels | 
