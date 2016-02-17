@@ -51,7 +51,7 @@
  * label - Pipeline label.
  * start
  * end
- * statusCode
+ * statusCode - See [definition](https://github.com/linkedpipes/etl/blob/master/commons-entities/src/main/java/com/linkedpipes/commons/entities/executor/ExecutionStatusCode.java).
  * lastUpdate - Time of last pipeline message, progress update.
  * pipelineProgress
   * current - Number of currently executed DPUs. 
