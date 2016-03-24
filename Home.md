@@ -1,3 +1,5 @@
+# REST API
+
 | URL                           | Method | Description                           |
 | ----------------------------- |:------:| ------------------------------------- |
 | /api/v1/execute?uri={IRI}     | POST   | Starts execution of given pipeline, determiend by {IRI}. The IRI must be of a local pipeline, ie. obtained from /resources/pipelines. Response contains ID of newly created execution. |
