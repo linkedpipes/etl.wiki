@@ -21,3 +21,13 @@
 | /resources/executions/{id}/logs     | GET    | Return log file for the execution. |
 | /resources/executions/{id}/labels   | GET    | Return labels for all resource used in execution. |
 | /resources/executions/{id}/debug    | GET    | Return debug data for the execution. |
+
+Pipeline execution status codes:
+* 120 - QUEUED
+* 140 - INITIALIZING
+* 160 - RUNNING
+* 200 - FINISHED
+* 511 - FAILED
+* 512 - FAILED_ON_THROWABLE
+* 513 - INITIALIZATION_FAILED
+
