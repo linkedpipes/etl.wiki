@@ -1,7 +1,5 @@
 # REST API
 
-> An API update in progress (https://github.com/linkedpipes/etl/issues/98)
-
 The LinkedPipes ELT consists of three components:
 * Executor
 * Executor-Monitor
