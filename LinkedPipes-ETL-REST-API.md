@@ -8,6 +8,8 @@ The LinkedPipes ELT consists of three components:
 
 All APIs are documented using Swagger, the files can be opened in Swagger [editor](http://editor.swagger.io/) (or [older version of editor](http://editor2.swagger.io/)).
 
+If you are interested only in a pipeline execution you can take a look at [example using curl](/linkedpipes/etl/wiki/Pipeline-execution-with-curl)
+
 ### Executor
 Executor is responsible for execution of a single pipeline, only one pipeline can be executed by executor at a time. 
 Executor loads pipeline definition from local machine and executes it. For the duration of the pipeline execution a status monitor is accessible. 
