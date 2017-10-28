@@ -3,19 +3,28 @@
 The LinkedPipes ELT consists of three components:
 * Executor
 * Executor-Monitor
+* Storage
 * Frontend
 
-### Executor
-Executor is responsible for pipeline execution. It load pipeline definition from local machine and execute it. For the duration of the pipeline execution a status monitor is accessible. 
+All APIs are documented using Swagger, the files can be opened in Swagger [editor](http://editor.swagger.io/) (or [older version of editor](http://editor2.swagger.io/)).
 
-[Develop branch API Documentation](http://editor.swagger.io/#/?import=https://raw.githubusercontent.com/linkedpipes/etl/develop/documentation/api/executor.json)
+### Executor
+Executor is responsible for execution of a single pipeline, only one pipeline can be executed by executor at a time. 
+Executor loads pipeline definition from local machine and executes it. For the duration of the pipeline execution a status monitor is accessible. 
+
+[Develop branch API Documentation](https://raw.githubusercontent.com/linkedpipes/etl/develop/documentation/api/executor.yaml)
 
 ### Executor-Monitor
-Executor-Monitor can be seen as an instance manager. It accept pipeline for executions and execute them one a free executor is online. It can be used to access the information about executions, logs and debug data. 
+Executor-Monitor can be seen as an instance manager. It accepts pipelines for executions and execute them using Executor. It is also responsible for providing access to logs, debug data and pipeline status.
 
-[Develop branch API Documentation](http://editor.swagger.io/#/?import=https://raw.githubusercontent.com/linkedpipes/etl/develop/documentation/api/executor-monitor.json)
+[Develop branch API Documentation](https://raw.githubusercontent.com/linkedpipes/etl/develop/documentation/api/executor-monitor.yaml)
+
+### Storage
+Storage manages pipelines and components. It is also responsible for converting pipelines to form in which they can be executed.
+
+[Develop branch API Documentation](https://raw.githubusercontent.com/linkedpipes/etl/develop/documentation/api/storage.yaml)
 
 ### Frontend
-Frontend provide storage for the pipelines and components. It also host internal translation service that must transform pipeline prior to its execution. The web server is hosted in the frontend. This component is designed to be used as LinkedPipes ELT API gate.
+Host LP ETL web-client and serve as a API gate. For now also takes responsibility for managing process before the pipeline execution, ie. retrieve pipeline definition, unpack pipeline and submit it for executor to Executor-Monitor. 
 
-[Develop branch  API Documentation](http://editor.swagger.io/#/?import=https://raw.githubusercontent.com/linkedpipes/etl/develop/documentation/api/frontend.json)
+[Develop branch API Documentation](https://raw.githubusercontent.com/linkedpipes/etl/develop/documentation/api/frontend.yaml)
