@@ -1,4 +1,4 @@
-Examples assume that a LP ETL is running on a local host with default setting.
+Examples assume that an LP-ETL instance is running on localhost with default settings.
 
 ### Pipeline from a file
 ```curl -i -X POST -H "Content-Type: multipart/form-data" -F "pipeline=@pipeline.jsonld" localhost:8080/resources/executions```
