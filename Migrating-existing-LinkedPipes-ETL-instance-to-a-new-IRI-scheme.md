@@ -1,4 +1,4 @@
-# Migrating existing LinkedPipes ETL instance to a new URI/IRI scheme
+# Migrating existing LinkedPipes ETL instance to a new IRI scheme
 
 Sometimes it is necessary to migrate an existing LP-ETL instance to a new IRI scheme.
 An example of such a situation may be implementing a reverse proxy, HTTPS, password protection or simply moving the entire instance to another server.
