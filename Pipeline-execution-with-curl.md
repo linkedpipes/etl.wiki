@@ -22,4 +22,21 @@ Pipeline used in this examples (`pipeline-unpack.jsonld` files) must be in a for
 
 ```curl -i -X POST -H "Content-Type: multipart/form-data" -F "pipeline=@pipeline-unpack.jsonld" -F "input=@data-1.dat" -F "input=@data-2.dat" localhost:8080/resources/executions?unpacked_pipeline=1```
 
+### Pipeline from a local instance with user inputs and configuration
+The content of file `data.dat` will be available in the [input component](https://etl.linkedpipes.com/components/e-pipelineinput). The content of `options.jsonld` will be used to configure the execution.
+
+```curl -i -X POST -H "Content-Type: multipart/form-data" -F "input=@data.dat" -F "configuration=@options.jsonld" localhost:8080/resources/executions?pipeline=http://localhost:8080/resources/pipelines/created-1515419801862```
+
+The `options.jsonld` can be used to set additional execution parameter. An example `options.jsonld` file may look like this:
+```
+{
+    "@id": "http://localhost/base",
+    "@type" : "http://etl.linkedpipes.com/ontology/ExecutionOptions",
+    "http://linkedpipes.com/ontology/deleteWorkingData" : true,
+    "http://linkedpipes.com/ontology/saveDebugData" : false,  
+    "http://linkedpipes.com/ontology/logPolicy" : { 
+    "@id" : "http://linkedpipes.com/ontology/log/DeleteOnSuccess" }
+}
+```
+
 
